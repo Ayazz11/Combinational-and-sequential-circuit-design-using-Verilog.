@@ -1,0 +1,54 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Tue Aug 25 14:47:47 2026
+# Process ID         : 22184
+# Current directory  : D:/MTECH/Vivado Files
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent24132 D:\MTECH\Vivado Files\4_bit_Parallel_adder.xpr
+# Log file           : D:/MTECH/Vivado Files/vivado.log
+# Journal file       : D:/MTECH/Vivado Files\vivado.jou
+# Running On         : DESKTOP-K9K11CV
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19045
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 8320 MB
+# Swap memory        : 21430 MB
+# Total Virtual      : 29750 MB
+# Available Virtual  : 5157 MB
+#-----------------------------------------------------------
+start_gui
+open_project {D:/MTECH/Vivado Files/4_bit_Parallel_adder.xpr}
+INFO: [Project 1-313] Project file moved from 'C:/Users/Mohd. Siddiq Mohsin/OneDrive/Desktop/HDL/4_bit_Parallel_adder' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/MTECH/Vivado Files/4_bit_Parallel_adder.gen/sources_1'.
+WARNING: [filemgmt 56-3] IPUserFilesDir: Could not find the directory 'D:/MTECH/Vivado Files/4_bit_Parallel_adder.ip_user_files'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'D:/MTECH/Vivado Files/4_bit_Parallel_adder.srcs/sources_1/new/R_C_A.vhd', nor could it be found using path 'C:/Users/Mohd. Siddiq Mohsin/OneDrive/Desktop/HDL/4_bit_Parallel_adder/4_bit_Parallel_adder.srcs/sources_1/new/R_C_A.vhd'.
+Scanning sources...
+Finished scanning sources
+INFO: [Project 1-230] Project '4_bit_Parallel_adder.xpr' upgraded for this version of Vivado.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+update_compile_order -fileset sources_1
+close_project
+open_project -read_only {D:/MTECH/Vivado Files/full_adder.xpr}
+INFO: [Project 1-313] Project file moved from 'C:/Users/Mohd. Siddiq Mohsin/OneDrive/Desktop/HDL/full_adder' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/MTECH/Vivado Files/full_adder.gen/sources_1'.
+WARNING: [filemgmt 56-3] IPUserFilesDir: Could not find the directory 'D:/MTECH/Vivado Files/full_adder.ip_user_files'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'D:/MTECH/Vivado Files/full_adder.srcs/sources_1/new/Full_Adder.v', nor could it be found using path 'C:/Users/Mohd. Siddiq Mohsin/OneDrive/Desktop/HDL/full_adder/full_adder.srcs/sources_1/new/Full_Adder.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'D:/MTECH/Vivado Files/full_adder.srcs/sim_1/new/Full_Adder_tb.v', nor could it be found using path 'C:/Users/Mohd. Siddiq Mohsin/OneDrive/Desktop/HDL/full_adder/full_adder.srcs/sim_1/new/Full_Adder_tb.v'.
+CRITICAL WARNING: [Project 1-311] Could not find the file 'D:/MTECH/Vivado Files/Full_Adder_tb_behav.wcfg', nor could it be found using path 'C:/Users/Mohd. Siddiq Mohsin/OneDrive/Desktop/HDL/full_adder/Full_Adder_tb_behav.wcfg'.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-229] Project 'full_adder.xpr' is read-only and therefore could not be upgraded for this version of Vivado.  Use 'File | Save Project As...' if you wish to save an upgraded copy.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Aug 25 14:50:45 2026...
